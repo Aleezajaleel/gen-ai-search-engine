@@ -34,17 +34,3 @@ This app processes user queries, uses tools & agents to fetch relevant informati
 ┣ 📂 assets # Images / Static files
 ┗ 📜 README.md # Project documentation
 
-yaml
-Copy
-Edit
-## ⚙️ Installation
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/Aleezajaleel/gen-ai-search-engine.git
-   cd gen-ai-search-engine
-   ## ⚙️ Installation
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/Aleezajaleel/gen-ai-search-engine.git
-   cd gen-ai-search-engin
-   streamlit run agent1.py
